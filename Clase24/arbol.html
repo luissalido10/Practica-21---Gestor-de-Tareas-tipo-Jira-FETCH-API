@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Simple Page</title>
+</head>
+<body>
+
+    <section>
+        <p>
+            <a href="#">Link</a>
+        </p>
+
+        <p>A paragraph...</p>
+    </section>
+
+    <section name = "parrafo1" class="parrafoBonito">
+        <p>A second para...</p>
+    </section>
+
+    <section id?="seccion2" class="bonita">
+        <img src="imagen.jpg">
+    </section>
+
+    <script>
+        let secciones = document.getElementsByTagName("section");
+        console.log(secciones);
+
+        let parrafo1 = document.getElementsByName("parrafo1");
+        console.log(parrafo1);
+
+        let seccion2 = document.getElementById("seccion2");
+        console.log(seccion2);
+
+        let element = document.createElement("p");
+        let texto = document.createTextNode("Hola mundo estoy creando contenido de forma dinamica");
+        element.appendChild(texto);
+        document.body.appendChild(element);
+
+        let seccionbonita = document.querySelector(".bonita");
+        console.log(seccionbonita);
+
+        let seccion2query = document.querySelector("#seccion2");
+        console.log(seccion2query);
+    </script>
+
+
+</body>
+</html>
